@@ -2,4 +2,4 @@
 
 Public physiology newsletter for first-year MBBS students at SRMSIMS, Bareilly.
 
-Current release: v0.2 demonstration. Academic samples await faculty review. Google publishing is not yet activated. No private drafts or backend credentials are included in this repository.
+v0.2 demonstration: academic samples await faculty review. Private Google publishing is not yet activated. Only public app files are included here.
